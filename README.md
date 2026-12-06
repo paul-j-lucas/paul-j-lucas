@@ -89,6 +89,6 @@ he's published [Why Learn C](https://link.springer.com/book/10.1007/979-8-8688-1
 GitHub is the _only_ official site
 where my source code profile and repositories
 are hosted.
-Any other site you might find a copy of my GitHub profile
+Any other sites you might find a copy of my GitHub profile
 or repositories
 are _not_ authorized by me.
